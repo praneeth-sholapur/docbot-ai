@@ -88,7 +88,7 @@ Open `http://localhost:5000` in your browser.
 
 ## Limitations
 
-Demo project. No automated tests yet, and it has not been evaluated for accuracy.
+Demo project. A small pytest suite covers text chunking and file-type routing, but the app has not been evaluated for accuracy.
 
 ## What I learned building this
 
