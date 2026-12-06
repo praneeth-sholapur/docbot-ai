@@ -33,7 +33,7 @@ Standard RAG pipeline, built from scratch without LangChain or any abstraction l
 6. Pinecone finds the 5 most relevant chunks via similarity search
 7. Those chunks sent to Claude as context → Claude generates a grounded answer
 
-Claude is instructed to only answer from the provided context. If the answer isn't in the document, it says so — no hallucination.
+Claude is instructed to only answer from the provided context. If the answer isn't in the document, it says so — designed to reduce hallucination by answering only from retrieved context.
 
 ---
 
@@ -85,6 +85,10 @@ python server.py
 Open `http://localhost:5000` in your browser.
 
 ---
+
+## Limitations
+
+Demo project. A small pytest suite covers text chunking and file-type routing, but the app has not been evaluated for accuracy.
 
 ## What I learned building this
 
